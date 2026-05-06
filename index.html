@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="shortcut icon" href="/images/favicon-32x32.png" type="image/x-icon">
+  <link rel="stylesheet" href="src/style.css">
+  <script type="module" src="src/main.js"></script>
+  <title>Advice Generator App</title>
+</head>
+
+<body class="min-h-screen bg-gray-800 flex justify-center items-center px-8">
+  <main class="w-full flex justify-center items-center">
+    <section class="h-max bg-gray-600 pt-6 px-4 w-full max-w-86 rounded-lg flex flex-col justify-center items-center relative lg:max-w-115 lg:px-12 lg:pt-10">
+      <h1 class="font-manrope text-green-300 font-extrabold text-sm text-center pb-6">A D V I C E #<span id="id-output"></span></h1>
+      <p id="advice-output" class="h-max min-h-20 text-center text-blue-200 font-manrope font-extrabold text-lg lg:text-[1.75rem] lg:leading-tight"></p>
+      <img src="/images/pattern-divider-mobile.svg" alt="divider" class="w-full pb-12 pt-4 lg:pt-8">
+      <button type="button" id="btn" class="bg-green-300 p-4 rounded-full absolute -bottom-7 active:shadow-[0_0_30px_5px_hsl(150,100%,66%)] cursor-pointer lg:p-5">
+        <img src="/images/icon-dice.svg" alt="dice icon">
+      </button>
+    </section>
+  </main>
+</body>
+
+</html>
